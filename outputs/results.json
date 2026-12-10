@@ -1,0 +1,69 @@
+{
+  "data_quality": {
+    "raw_rows": 294478,
+    "misassigned_rows": 3893,
+    "duplicate_rows": 1,
+    "clean_users": 290584,
+    "start_date": "2017-01-02 00:00:00",
+    "end_date": "2017-01-24 00:00:00",
+    "pct_removed": 1.32
+  },
+  "sample_ratio_mismatch": {
+    "chi2": 0.004,
+    "p_value": 0.9468,
+    "srm_detected": false
+  },
+  "main_effect": {
+    "control_rate": 0.12039,
+    "treatment_rate": 0.11881,
+    "abs_diff_pp": -0.158,
+    "rel_lift_pct": -1.31,
+    "ci95_abs_diff_pp": [
+      -0.394,
+      0.078
+    ],
+    "z": -1.311,
+    "p_two_sided": 0.1899,
+    "p_one_sided_new_better": 0.9051,
+    "significant": false
+  },
+  "power": {
+    "users_per_arm": 145274,
+    "mde_abs_pp": 0.34,
+    "mde_rel_pct": 2.83,
+    "users_per_arm_needed": {
+      "1pct_lift": 1151868,
+      "2pct_lift": 289197,
+      "5pct_lift": 46857
+    }
+  },
+  "segments": {
+    "interaction_lr_p_value": 0.2916,
+    "by_country": {
+      "CA": {
+        "users": 14499,
+        "control_rate": 0.11878,
+        "treatment_rate": 0.1119,
+        "rel_lift_pct": -5.79
+      },
+      "UK": {
+        "users": 72466,
+        "control_rate": 0.12002,
+        "treatment_rate": 0.12117,
+        "rel_lift_pct": 0.96
+      },
+      "US": {
+        "users": 203619,
+        "control_rate": 0.12063,
+        "treatment_rate": 0.11847,
+        "rel_lift_pct": -1.79
+      }
+    }
+  },
+  "novelty": {
+    "full_days": 21,
+    "days_treatment_ahead": 6,
+    "gap_trend_pp_per_day": -0.013,
+    "gap_trend_p_value": 0.5345
+  }
+}

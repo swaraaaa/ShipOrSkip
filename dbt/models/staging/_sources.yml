@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: ab_events
+        description: One row per page exposure from the landing page experiment.
+      - name: countries
+        description: User country lookup.

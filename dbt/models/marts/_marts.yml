@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: fct_experiment_users
+    description: One clean exposure per user, joined to country.
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+      - name: experiment_group
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['control', 'treatment']
+      - name: converted
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
+      - name: country
+        data_tests: [not_null]
+
+  - name: agg_conversion_by_group
+    columns:
+      - name: experiment_group
+        data_tests: [unique]
